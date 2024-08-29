@@ -15,8 +15,6 @@ Entropy Lotus is a 2D-style adventure RPG game with the goal of providing an imm
 - **Phase Four**: Official release and continuous updates
 ## Team Collaboration
 - **Development Team**: [Team Composition and Responsibilities](https://chatglm.cn/main/Team_Composition_and_Responsibilities)
-- **Communication Channels**: [Slack Channel](https://chatglm.cn/main/Slack_Channel), [Mailing List](https://chatglm.cn/main/Mailing_List)
-- **Meeting Schedule**: [Meeting Schedule](https://chatglm.cn/main/Meeting_Schedule)
 ## Development Documentation
 ### Overall Design
 - [Game Design Document](https://chatglm.cn/main/Game_Design_Document)
