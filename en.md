@@ -53,3 +53,6 @@ If you have any questions or need assistance, please contact us through the foll
 - **Email**: [Development Team Email]()
 
 The Entropy Lotus project is under intense development, and we appreciate the hard work and contributions of every team member!
+
+
+_At present, English page maintenance is difficult and updates are temporarily suspended. After the Chinese page is updated and perfected, English updates will be carried out again_
